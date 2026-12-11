@@ -104,7 +104,7 @@ An ancestor to this tool was <a href="https://drive.google.com/file/d/0B3axqSlhN
 - [Xentax](https://xentax.com)
 - [Lua Utils for W3](https://github.com/hhrhhr/Lua-utils-for-Witcher-3)
 - [TW3 Booster](https://github.com/gamebooster/witcher3-booster)
-- [TW3 Converter](https://bitbucket.org/jlouis/witcherconverter)
+- [TW3 Converter](https://bitbucket.org/jlouis/witcherconverter)ing
 - [VgmToolbox](https://sourceforge.net/projects/vgmtoolbox/)
 - [TW3 Mod Discussion](http://forums.cdprojektred.com/forum/en/the-witcher-series/the-witcher-3-wild-hunt/mod-discussions)
 - [Payday 2 Modding Information](https://bitbucket.org/zabb65/payday-2-modding-information)
@@ -116,3 +116,7 @@ An ancestor to this tool was <a href="https://drive.google.com/file/d/0B3axqSlhN
 ## License
 
 ***Copyright Disclaimer:*** Under Section 107 of the Copyright Act 1976, allowance is made for "fair use" for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use.. This project is solely made for research and in no way made to generate any revenue.
+
+
+
+note from oiken_: this fork is supposed to be my attempt at trying strip as much of microslop stuff as I can while making wkit gui functional for linux natively. also huge thanks to manavortex and spirit for entertaining the possibility of my silly idea :P
